@@ -491,3 +491,32 @@
     .card { padding: 1.5rem; border-left-width: 4px; }
     .card h1 { font-size: 1.6rem; }
 }
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.action-buttons form {
+    margin: 0;
+    padding: 0;
+}
+
+.action-buttons button {
+    margin: 0;
+}
+
+.btn-edit {
+    border: none;
+    border-radius: 7px;
+    padding: 0.3rem 0.75rem;
+    font-weight: 700;
+    font-size: 0.82rem;
+    cursor: pointer;
+    background: #e0f2fe;
+    color: #075985;
+}
+
+.btn-edit:hover {
+    background: #bae6fd;
+}

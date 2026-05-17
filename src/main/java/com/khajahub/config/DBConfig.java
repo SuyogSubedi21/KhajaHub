@@ -108,13 +108,7 @@ public final class DBConfig {
             stmt.execute("UPDATE menu_items SET image_url='images/mango-lassi.jpg' WHERE name='Mango Lassi'");
             stmt.execute("UPDATE menu_items SET image_url='images/kheer.jpg' WHERE name='Kheer'");
             stmt.execute("UPDATE menu_items SET image_url='images/sel-roti.jpg' WHERE name='Sel Roti'");
-            // Add extra items if not present
-            stmt.execute("INSERT IGNORE INTO menu_items (name, description, price, category, image_url) VALUES ('Puri Tarkari','Deep-fried fluffy puri served with spiced potato curry',90.00,'Main Course','images/puri-tarkari.jpg')");
-            stmt.execute("INSERT IGNORE INTO menu_items (name, description, price, category, image_url) VALUES ('Gundruk Soup','Traditional fermented leafy greens soup with Nepali spices',80.00,'Main Course','images/gundruk-soup.jpg')");
-            stmt.execute("INSERT IGNORE INTO menu_items (name, description, price, category, image_url) VALUES ('Chatpate','Spicy puffed rice mixed with boiled potato, onion & tangy sauce',40.00,'Snacks','images/chatpate.jpg')");
-            stmt.execute("INSERT IGNORE INTO menu_items (name, description, price, category, image_url) VALUES ('Bread Omelette','Toasted bread served with a spiced egg omelette',60.00,'Snacks','images/bread-omelette.jpg')");
-            stmt.execute("INSERT IGNORE INTO menu_items (name, description, price, category, image_url) VALUES ('Cold Coffee','Chilled blended coffee with milk and ice — perfect on a hot day',50.00,'Beverages','images/cold-coffee.jpg')");
-            stmt.execute("INSERT IGNORE INTO menu_items (name, description, price, category, image_url) VALUES ('Juju Dhau','Royal Bhaktapur yogurt — thick, creamy and mildly sweet',50.00,'Desserts','images/juju-dhau.jpg')");
+           
         } catch (SQLException e) {
             throw new RuntimeException("Failed to initialize KhajaHub database: " + e.getMessage(), e);
         }
